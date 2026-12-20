@@ -1,0 +1,13 @@
+
+# English-Dari Kindle Dictionary
+# Version: 0.1.0
+#
+# Tested Python versions:
+# Python 3.13.12
+# Python 3.15.3
+#
+# No third-party Python packages are currently required.
+# The project uses Python's standard library.
+#
+# External build tool:
+# Amazon Kindle Previewer 4
