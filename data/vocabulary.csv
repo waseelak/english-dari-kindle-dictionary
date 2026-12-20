@@ -1,0 +1,101 @@
+entry_id,headword,part_of_speech,pronunciation,dari,persian,definition_dari,example_en,example_dari,source,review_status
+E000001,accept,verb,,پذیرفتن، قبول کردن,,,,,AI-generated draft,pending
+E000002,achieve,verb,,به دست آوردن، دست یافتن,,,,,AI-generated draft,pending
+E000003,act,verb,,عمل کردن,,,,,AI-generated draft,pending
+E000004,add,verb,,اضافه کردن,,,,,AI-generated draft,pending
+E000005,agree,verb,,موافق بودن,,,,,AI-generated draft,pending
+E000006,allow,verb,,اجازه دادن,,,,,AI-generated draft,pending
+E000007,answer,noun,,جواب، پاسخ,,,,,AI-generated draft,pending
+E000008,appear,verb,,ظاهر شدن,,,,,AI-generated draft,pending
+E000009,ask,verb,,پرسیدن، درخواست کردن,,,,,AI-generated draft,pending
+E000010,avoid,verb,,دوری کردن، پرهیز کردن,,,,,AI-generated draft,pending
+E000011,be,verb,,بودن,,,,,AI-generated draft,pending
+E000012,become,verb,,شدن,,,,,AI-generated draft,pending
+E000013,begin,verb,,آغاز کردن، شروع کردن,,,,,AI-generated draft,pending
+E000014,believe,verb,,باور داشتن,,,,,AI-generated draft,pending
+E000015,book,noun,,کتاب,,,,,AI-generated draft,pending
+E000016,bring,verb,,آوردن,,,,,AI-generated draft,pending
+E000017,build,verb,,ساختن,,,,,AI-generated draft,pending
+E000018,buy,verb,,خریدن,,,,,AI-generated draft,pending
+E000019,call,verb,,صدا زدن، زنگ زدن,,,,,AI-generated draft,pending
+E000020,care,noun,,مراقبت، توجه,,,,,AI-generated draft,pending
+E000021,change,verb,,تغییر دادن، تغییر کردن,,,,,AI-generated draft,pending
+E000022,child,noun,,طفل، کودک,کودک,,,,AI-generated draft,pending
+E000023,choose,verb,,انتخاب کردن,,,,,AI-generated draft,pending
+E000024,close,verb,,بستن,,,,,AI-generated draft,pending
+E000025,come,verb,,آمدن,,,,,AI-generated draft,pending
+E000026,continue,verb,,ادامه دادن,,,,,AI-generated draft,pending
+E000027,create,verb,,ایجاد کردن، ساختن,,,,,AI-generated draft,pending
+E000028,day,noun,,روز,,,,,AI-generated draft,pending
+E000029,decide,verb,,تصمیم گرفتن,,,,,AI-generated draft,pending
+E000030,develop,verb,,انکشاف دادن، توسعه دادن,توسعه دادن,,,,AI-generated draft,pending
+E000031,do,verb,,انجام دادن,,,,,AI-generated draft,pending
+E000032,drink,verb,,نوشیدن,,,,,AI-generated draft,pending
+E000033,eat,verb,,خوردن,,,,,AI-generated draft,pending
+E000034,end,noun,,پایان، ختم,,,,,AI-generated draft,pending
+E000035,enjoy,verb,,لذت بردن,,,,,AI-generated draft,pending
+E000036,example,noun,,مثال، نمونه,,,,,AI-generated draft,pending
+E000037,explain,verb,,توضیح دادن,,,,,AI-generated draft,pending
+E000038,feel,verb,,احساس کردن,,,,,AI-generated draft,pending
+E000039,find,verb,,پیدا کردن,,,,,AI-generated draft,pending
+E000040,follow,verb,,دنبال کردن، پیروی کردن,,,,,AI-generated draft,pending
+E000041,friend,noun,,دوست,,,,,AI-generated draft,pending
+E000042,get,verb,,گرفتن، به دست آوردن,,,,,AI-generated draft,pending
+E000043,give,verb,,دادن,,,,,AI-generated draft,pending
+E000044,go,verb,,رفتن,,,,,AI-generated draft,pending
+E000045,good,adjective,,خوب، نیک,,,,,AI-generated draft,pending
+E000046,happen,verb,,رخ دادن، اتفاق افتادن,,,,,AI-generated draft,pending
+E000047,have,verb,,داشتن,,,,,AI-generated draft,pending
+E000048,hear,verb,,شنیدن,,,,,AI-generated draft,pending
+E000049,help,verb,,کمک کردن,,,,,AI-generated draft,pending
+E000050,home,noun,,خانه، منزل,,,,,AI-generated draft,pending
+E000051,hope,noun,,امید,,,,,AI-generated draft,pending
+E000052,important,adjective,,مهم,,,,,AI-generated draft,pending
+E000053,improve,verb,,بهبود دادن، بهتر شدن,,,,,AI-generated draft,pending
+E000054,include,verb,,شامل کردن,,,,,AI-generated draft,pending
+E000055,irritate,verb,,اذیت کردن، آزار دادن، تحریک کردن,,,,,AI-generated draft,pending
+E000056,keep,verb,,نگه داشتن,,,,,AI-generated draft,pending
+E000057,know,verb,,دانستن، شناختن,,,,,AI-generated draft,pending
+E000058,learn,verb,,یاد گرفتن، آموختن,,,,,AI-generated draft,pending
+E000059,leave,verb,,ترک کردن، رفتن,,,,,AI-generated draft,pending
+E000060,life,noun,,زندگی، حیات,,,,,AI-generated draft,pending
+E000061,listen,verb,,گوش دادن,,,,,AI-generated draft,pending
+E000062,live,verb,,زندگی کردن,,,,,AI-generated draft,pending
+E000063,look,verb,,نگاه کردن,,,,,AI-generated draft,pending
+E000064,lose,verb,,از دست دادن، باختن,,,,,AI-generated draft,pending
+E000065,make,verb,,ساختن، درست کردن,,,,,AI-generated draft,pending
+E000066,mean,verb,,معنی دادن، منظور داشتن,,,,,AI-generated draft,pending
+E000067,meet,verb,,ملاقات کردن، دیدن,,,,,AI-generated draft,pending
+E000068,need,verb,,نیاز داشتن,,,,,AI-generated draft,pending
+E000069,new,adjective,,نو، جدید,,,,,AI-generated draft,pending
+E000070,open,verb,,باز کردن,,,,,AI-generated draft,pending
+E000071,people,noun,,مردم,,,,,AI-generated draft,pending
+E000072,place,noun,,جا، مکان,,,,,AI-generated draft,pending
+E000073,play,verb,,بازی کردن,,,,,AI-generated draft,pending
+E000074,problem,noun,,مشکل، مسئله,,,,,AI-generated draft,pending
+E000075,put,verb,,گذاشتن,,,,,AI-generated draft,pending
+E000076,read,verb,,خواندن,,,,,AI-generated draft,pending
+E000077,receive,verb,,دریافت کردن,,,,,AI-generated draft,pending
+E000078,remember,verb,,به یاد داشتن، به یاد آوردن,,,,,AI-generated draft,pending
+E000079,resilient,adjective,,مقاوم، استوار، تاب‌آور,,,,,AI-generated draft,pending
+E000080,return,verb,,برگشتن، پس دادن,,,,,AI-generated draft,pending
+E000081,run,verb,,دویدن، اداره کردن,,,,,AI-generated draft,pending
+E000082,say,verb,,گفتن,,,,,AI-generated draft,pending
+E000083,school,noun,,مکتب,مدرسه,,,,AI-generated draft,pending
+E000084,see,verb,,دیدن,,,,,AI-generated draft,pending
+E000085,send,verb,,فرستادن,,,,,AI-generated draft,pending
+E000086,show,verb,,نشان دادن,,,,,AI-generated draft,pending
+E000087,speak,verb,,گپ زدن، صحبت کردن,حرف زدن,,,,AI-generated draft,pending
+E000088,start,verb,,شروع کردن,,,,,AI-generated draft,pending
+E000089,study,verb,,درس خواندن، مطالعه کردن,,,,,AI-generated draft,pending
+E000090,take,verb,,گرفتن، بردن,,,,,AI-generated draft,pending
+E000091,teach,verb,,درس دادن، آموزش دادن,,,,,AI-generated draft,pending
+E000092,tell,verb,,گفتن، خبر دادن,,,,,AI-generated draft,pending
+E000093,think,verb,,فکر کردن,,,,,AI-generated draft,pending
+E000094,time,noun,,وقت، زمان,,,,,AI-generated draft,pending
+E000095,try,verb,,کوشش کردن، تلاش کردن,,,,,AI-generated draft,pending
+E000096,understand,verb,,فهمیدن، درک کردن,,,,,AI-generated draft,pending
+E000097,use,verb,,استفاده کردن,,,,,AI-generated draft,pending
+E000098,want,verb,,خواستن,,,,,AI-generated draft,pending
+E000099,work,verb,,کار کردن,,,,,AI-generated draft,pending
+E000100,write,verb,,نوشتن,,,,,AI-generated draft,pending
